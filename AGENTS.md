@@ -47,6 +47,25 @@ These are wired via `opencode.json` `instructions` array or YAML frontmatter `al
 - Do not set or rely on `GH_TOKEN` for git operations. The env var may contain stale credentials.
 - If `GH_TOKEN` is set and invalid, unset it before running `gh` commands.
 
+## Org & forks (LGPLv3 → MIT migration)
+
+**Work target: `QCObjects` org. `QuickCorp` org is read-only history — never push, PR, or release there.**
+
+- Background: the framework was maintained by QuickCorp under LGPLv3 in `QuickCorp/*`
+  repos. The MIT migration moves hosting to `QCObjects/*` (history preserved via
+  fork/transfer). All new work lands in `QCObjects` repos only.
+- **After every clone, pin the gh default repo.** Cloning a fork can leave `gh`
+  defaulting to the SOURCE repo, so PRs/issues/actions would silently target
+  `QuickCorp` instead of the fork. Run in the fresh checkout:
+  ```bash
+  git remote -v  # MUST show git@github.com:QCObjects/<repo>.git (SSH), never QuickCorp
+  gh repo set-default QCObjects/<repo>
+  gh repo view --json nameWithOwner --jq .nameWithOwner  # MUST print QCObjects/<repo>
+  ```
+- If `git remote -v` ever shows `QuickCorp`, stop and fix the remote
+  (`git remote set-url origin git@github.com:QCObjects/<repo>.git`) before any
+  fetch/push — never push to `QuickCorp`, even by accident.
+
 ## Default model
 
 `opencode.json` defaults to local inference at `http://api:8000/v1` (model.gguf). Cloud model aliases (`big-pickle`, `deepseek-v4-flash-free`, etc.) — switch with `/model`.
