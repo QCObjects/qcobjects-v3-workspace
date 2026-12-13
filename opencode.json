@@ -41,6 +41,50 @@
   "instructions": [
     "AGENTS.md",
     ".opencode/instructions/git-workflow.md",
-    "nacedigital-landing-page/.opencode/instructions/secrets.md"
-  ]
+    ".agents/skills/absev1/SKILL.md",
+    ".agents/skills/ghw/SKILL.md",
+    ".agents/skills/hud-setup/SKILL.md",
+    ".agents/skills/ira-prompting/SKILL.md",
+    ".agents/skills/mission-script/SKILL.md",
+    ".agents/skills/org-geometry/SKILL.md",
+    ".agents/skills/pit-stop-audit/SKILL.md"
+
+  ],
+  "mcp": {
+    "servers": {
+      "mcp-hybrid-data-engine": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "@vibeleading/mcp-hybrid-data-engine"
+        ]
+      },
+      "mcp-real-time-scout": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "@vibeleading/mcp-real-time-scout"
+        ]
+      },
+      "mcp-document-architect": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "@vibeleading/mcp-document-architect"
+        ]
+      },
+      "mcp-privacy-shield": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "@vibeleading/mcp-privacy-shield"
+        ]
+      }
+    }
+  }
+
 }

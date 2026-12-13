@@ -1,0 +1,54 @@
+{
+  "skills": {
+    "ABSEv1": {
+      "commit": "7cc186f9e43bb915be1c0b4bc493820f4089d6f6",
+      "computedHash": "98bdf3ad15d0453addd0a4b951fb425f1850468f9a2a5dfc36fe69a6c39d8bdc",
+      "skillPath": "ABSEv1/SKILL.md",
+      "source": "agentic-framework-skills/ABSEv1",
+      "sourceType": "github"
+    },
+    "GHW": {
+      "commit": "fec2a991232afe628830de31c0c09e727978beb6",
+      "computedHash": "1c5713ffa18820e2068605ec57181d289ba959cd55c5a800d8191d44b0d98c5e",
+      "skillPath": "GHW/SKILL.md",
+      "source": "agentic-framework-skills/GHW",
+      "sourceType": "github"
+    },
+    "hud-setup": {
+      "commit": "f7517e1ccba980ece84e3b971a717da27c9a7403",
+      "computedHash": "e0ab4c0bef8256c71005f6b67649082e1144a144836fea92410edf8f3d577203",
+      "skillPath": "SKILL.md",
+      "source": "VibeLeading/hud-setup",
+      "sourceType": "github"
+    },
+    "ira-prompting": {
+      "commit": "75ea533c9bbf3b1a00858ecf797c4f73a13340a3",
+      "computedHash": "2e66dc8c82e2b2d389e84cad7bda4ee0947c8689d5d80652fe10b0bcab9ae424",
+      "skillPath": "SKILL.md",
+      "source": "VibeLeading/ira-prompting",
+      "sourceType": "github"
+    },
+    "mission-script": {
+      "commit": "da66a1369fcd8d519f61abacede5f6d0df590a92",
+      "computedHash": "4e1e8d42e0ca01e853706c9a6f43fa36e690739459098e290d0b655e2f30c4d6",
+      "skillPath": "SKILL.md",
+      "source": "VibeLeading/mission-script",
+      "sourceType": "github"
+    },
+    "org-geometry": {
+      "commit": "3d00876f5125bd94eab56981a06cd951c54c3bfc",
+      "computedHash": "d427bdeebbc989613823a46fafea0e88e4c55588229c0652f979718a2e327807",
+      "skillPath": "SKILL.md",
+      "source": "VibeLeading/org-geometry",
+      "sourceType": "github"
+    },
+    "pit-stop-audit": {
+      "commit": "fdb711d51cbcd3f5c62de3e4935ee805f8204a83",
+      "computedHash": "ee82a580d1d3f1736eccd9bd9c874435c2858d6057fb3df0892a9ca8a89001da",
+      "skillPath": "SKILL.md",
+      "source": "VibeLeading/pit-stop-audit",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
